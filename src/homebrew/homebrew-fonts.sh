@@ -16,6 +16,6 @@
 brew tap homebrew/cask-fonts
 
 # brew search font-
-brew install -–cask font-open-sans               # Open Sans is a humanist sans serif typeface designed by Steve Matteson, Type Director of Ascender Corp.
+brew install --cask font-open-sans               # Open Sans is a humanist sans serif typeface designed by Steve Matteson, Type Director of Ascender Corp.
 brew install --cask font-fira-code-nerd-font    # Fira Code Nerd Font is a free, open-source font that is designed to be used with Fira Code.
 brew install --cask font-victor-mono            # Victor Mono is a free, open-source font that is designed to be used with Fira Code.
