@@ -198,7 +198,7 @@ brew install rust-analyzer                 # rust-analyzer is a language server 
 brew install rustup-init                   # rustup-init is a tool for installing Rust
 brew install screenresolution              # screenresolution is a command line utility for changing screen resolution
 brew install shared-mime-info              # shared-mime-info is a library for MIME type utilities
-brew install shellcheck                    # shellcheck is a linter for shell scripts
+brew install shellcheck                    # Linter for shell scripts
 brew install shfmt                         # shfmt is a shell parser, formatter, and interpreter
 brew install shtool                        # shtool is a shell script tool
 brew install six                           # six is a Python 2/3 compatibility library
