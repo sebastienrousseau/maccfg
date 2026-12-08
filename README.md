@@ -55,26 +55,17 @@ to its Apple Silicon in Mac computers, introducing the Mac M-Series.
 Discover the source code, recommended software, tools, and libraries for the
 M-Series Development Guide in this repository.
 
-```shell
-├── COPYRIGHT
-├── LICENSE
-├── Makefile
-├── README.md
-├── Report.txt
-├── package.json
-└── src
-    ├── homebrew
-    │   ├── homebrew-casks.sh
-    │   ├── homebrew-fonts.sh
-    │   ├── homebrew-formulae.sh
-    │   └── homebrew-qlplugins.sh
-    └── macOS
-        ├── macOS-appstore.sh
-        ├── macOS-defaults.sh
-        ├── macOS-screensavers.sh
-        └── macOS-setup.sh
-
-4 directories, 14 files
+```text
+src
+├── homebrew
+│   ├── homebrew-casks.sh
+│   ├── homebrew-fonts.sh
+│   ├── homebrew-formulae.sh
+│   └── homebrew-qlplugins.sh
+└── macOS
+    ├── macOS-appstore.sh
+    ├── macOS-defaults.sh
+    └── macOS-setup.sh
 ```
 
 ## Setting Up Your Mac
@@ -100,7 +91,7 @@ software development.
 -   Open Terminal and run the following command:
 
 ``` shell
-chmod +x ./src/macOS/macOS-setup.sh && sh ./src/macOS/macOS-setup.sh`
+chmod +x ./src/macOS/macOS-setup.sh && sh ./src/macOS/macOS-setup.sh
 ```
 
 The script will install the following software:
@@ -245,7 +236,8 @@ Our beliefs:
 
 ## Licensing
 
-This project embraces the MIT License. View [LICENSE details](https://github.com/sebastienrousseau/maccfg/blob/main/LICENSE).
+maccfg is dual-licensed under either the [Apache License, Version 2.0](LICENSE-APACHE)
+or the [MIT License](LICENSE-MIT), at your option.
 
 ## Shoutouts & Credits
 
@@ -254,5 +246,5 @@ This project embraces the MIT License. View [LICENSE details](https://github.com
 Crafted with ❤ in London.
 
 
-[00]: https://kura.pro/maccfg/images/banners/maccfg.webp "Maccfg - Mac M-Series Software Development Setup Guide"
+[00]: https://cloudcdn.pro/maccfg/v1/banners/maccfg.webp "Maccfg - Mac M-Series Software Development Setup Guide"
 [01]: https://github.com/sebastienrousseau/maccfg/releases "Maccfg Download"
