@@ -17,36 +17,36 @@ brew tap homebrew/cask
 export HOMEBREW_CASK_OPTS="--appdir=/Applications"
 
 # brew list --cask | xargs -L1
-brew install --cask alacritty                   # Alacritty is a free, open-source, terminal emulator.
-brew install --cask aldente                     # Menu bar tool to limit maximum charging percentage
-brew install --cask alfred                      # Application launcher and productivity software.
-brew install --cask alt-tab                     # Enable Windows-like alt-tab.
-brew install --cask bartender                   # Bartender is a free, open-source, application launcher.
-brew install --cask bettertouchtool             # BetterTouchTool is a tool to help you with your Mac.
-brew install --cask betterzip                   # BetterZip is a free, open-source, command-line utility for archiving and extracting files.
-brew install --cask carbon-copy-cloner          # Carbon Copy Cloner is a free utility that allows you to copy and paste files.
-brew install --cask cleanmymac                  # CleanMyMac is a free utility that cleans up your Mac.
-brew install --cask cleanshot                   # Cleanshot is a free utility that cleans up your Mac.
-brew install --cask colorsnapper                # ColorSnapper is a free utility that helps you find the right color for your screen.
-brew install --cask copyclip                    # CopyClip is a free utility that allows you to copy and paste files.
-brew install --cask docker                      # Docker is a free utility that allows you to copy and paste files.
-brew install --cask dropbox                     # Client for the Dropbox cloud storage service.
-brew install --cask github                      # GitHub is a web-based Git repository hosting service.
-brew install --cask google-chrome               # Google Chrome Web browser.
-brew install --cask google-cloud-sdk            # Set of tools to manage resources and applications hosted on Google Cloud.
-brew install --cask imagealpha                  # ImageAlpha is a free utility that helps you find the right color for your screen.
-brew install --cask imageoptim                  # ImageOptim is a free utility that helps you find the right color for your screen.
-brew install --cask iterm2                      # iTerm2 is a terminal emulator for Mac.
-brew install --cask little-snitch               # Little Snitch is a free software that helps you find the right color for your screen.
-brew install --cask noun-project                # Noun Project is a free, open-source, web-based dictionary.
-brew install --cask pdf-squeezer                # PDF Squeezer is a free utility that helps you find the right color for your screen.
-brew install --cask postman                     # Postman is a free, open-source, web-based API client.
-brew install --cask sketch                      # Digital design and prototyping platform.
-brew install --cask skype                       # Video chat, voice call and instant messaging application.
-brew install --cask spotify                     # Music streaming service.
-brew install --cask suspicious-package          # Suspicious Package is a free utility that helps you find the right color for your screen.
-brew install --cask the-unarchiver              # Unpacks archive files.
-brew install --cask topnotch                    # Utility to hide the notch.
-brew install --cask visual-studio-code          # Open-source code editor.
-brew install --cask xscope                      # Tools for measuring, inspecting and testing on-screen graphics and layouts.
-brew install --cask zoom                        # Video communication and virtual meeting platform.
+brew install --cask alacritty          # Alacritty is a free, open-source, terminal emulator.
+brew install --cask aldente            # Menu bar tool to limit maximum charging percentage
+brew install --cask alfred             # Application launcher and productivity software.
+brew install --cask alt-tab            # Enable Windows-like alt-tab.
+brew install --cask bartender          # Bartender is a free, open-source, application launcher.
+brew install --cask bettertouchtool    # BetterTouchTool is a tool to help you with your Mac.
+brew install --cask betterzip          # BetterZip is a free, open-source, command-line utility for archiving and extracting files.
+brew install --cask carbon-copy-cloner # Carbon Copy Cloner is a free utility that allows you to copy and paste files.
+brew install --cask cleanmymac         # CleanMyMac is a free utility that cleans up your Mac.
+brew install --cask cleanshot          # Cleanshot is a free utility that cleans up your Mac.
+brew install --cask colorsnapper       # ColorSnapper is a free utility that helps you find the right color for your screen.
+brew install --cask copyclip           # CopyClip is a free utility that allows you to copy and paste files.
+brew install --cask docker             # Docker is a free utility that allows you to copy and paste files.
+brew install --cask dropbox            # Client for the Dropbox cloud storage service.
+brew install --cask github             # GitHub is a web-based Git repository hosting service.
+brew install --cask google-chrome      # Google Chrome Web browser.
+brew install --cask google-cloud-sdk   # Set of tools to manage resources and applications hosted on Google Cloud.
+brew install --cask imagealpha         # ImageAlpha is a free utility that helps you find the right color for your screen.
+brew install --cask imageoptim         # ImageOptim is a free utility that helps you find the right color for your screen.
+brew install --cask iterm2             # iTerm2 is a terminal emulator for Mac.
+brew install --cask little-snitch      # Little Snitch is a free software that helps you find the right color for your screen.
+brew install --cask noun-project       # Noun Project is a free, open-source, web-based dictionary.
+brew install --cask pdf-squeezer       # PDF Squeezer is a free utility that helps you find the right color for your screen.
+brew install --cask postman            # Postman is a free, open-source, web-based API client.
+brew install --cask sketch             # Digital design and prototyping platform.
+brew install --cask skype              # Video chat, voice call and instant messaging application.
+brew install --cask spotify            # Music streaming service.
+brew install --cask suspicious-package # Suspicious Package is a free utility that helps you find the right color for your screen.
+brew install --cask the-unarchiver     # Unpacks archive files.
+brew install --cask topnotch           # Utility to hide the notch.
+brew install --cask visual-studio-code # Open-source code editor.
+brew install --cask xscope             # Tools for measuring, inspecting and testing on-screen graphics and layouts.
+brew install --cask zoom               # Video communication and virtual meeting platform.

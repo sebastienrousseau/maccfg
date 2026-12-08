@@ -19,7 +19,6 @@
 # - https://github.com/kevinSuttle/macOS-Defaults/blob/master/REFERENCE.md
 # - https://github.com/superlumic/superlumic-config/blob/master/kevin.yml
 
-
 ###############################################################################
 # System Preferences for macOS                                                #
 ###############################################################################
@@ -131,7 +130,6 @@ sudo defaults write /Library/Preferences/com.apple.loginwindow AdminHostInfo Hos
 # printf "%s\n" "System: Disable smart dashes as they're annoying when typing code."
 # defaults write NSGlobalDomain NSAutomaticDashSubstitutionEnabled -bool false
 
-
 ###############################################################################
 # Activity Monitor                                                            #
 ###############################################################################
@@ -153,61 +151,59 @@ sudo defaults write /Library/Preferences/com.apple.loginwindow AdminHostInfo Hos
 # defaults write com.apple.ActivityMonitor SortColumn -string "CPUUsage"
 # defaults write com.apple.ActivityMonitor SortDirection -int 0
 
-
 ###############################################################################
 # Screenshot Settings                                                         #
 ###############################################################################
 
 # Screenshot: Disable shadow in screenshots
 # printf "%s\n" "Screenshot: Disable shadow in screenshots"
-printf "%s\n"  "Disabling shadow for screenshot."
+printf "%s\n" "Disabling shadow for screenshot."
 defaults write com.apple.screencapture disable-shadow -bool true
 
 # Screenshot: Save screenshots to the desktop
 # printf "%s\n" "Screenshot: Save screenshots to the desktop"
-printf "%s\n"  "Changing location of screenshots."
+printf "%s\n" "Changing location of screenshots."
 defaults write com.apple.screencapture location "${HOME}"/Pictures/Screenshots
 
 # Screenshot: Save screenshots in PNG format (other options: BMP, GIF, JPG, PDF, TIFF)
 # printf "%s\n" "Screenshot: Save screenshots in PNG format (other options: BMP, GIF, JPG, PDF, TIFF)"
-printf "%s\n"  "Save screenshots in PNG format (other options: BMP, GIF, JPG, PDF, TIFF)"
+printf "%s\n" "Save screenshots in PNG format (other options: BMP, GIF, JPG, PDF, TIFF)"
 defaults write com.apple.screencapture type -string "png"
-
 
 ###############################################################################
 # macOS Settings                                                              #
 ###############################################################################
 
 # macOS: Disabling natural scrolling
-printf "%s\n"  "macOS: Disabling natural scrolling."
+printf "%s\n" "macOS: Disabling natural scrolling."
 defaults write NSGlobalDomain com.apple.swipescrolldirection -bool false
 
 # macOS: Hiding internal drives on the desktop
-printf "%s\n"  "macOS: Hiding internal drives on the desktop."
+printf "%s\n" "macOS: Hiding internal drives on the desktop."
 defaults write com.apple.finder ShowHardDrivesOnDesktop -bool false
 
 # macOS: Hiding removable media on the desktop
-printf "%s\n"  "macOS: Hiding removable media on the desktop."
+printf "%s\n" "macOS: Hiding removable media on the desktop."
 defaults write com.apple.finder ShowRemovableMediaOnDesktop -bool false
 
 # macOS: Hiding external drives on the desktop
-printf "%s\n"  "macOS: Hiding external drives on the desktop."
+printf "%s\n" "macOS: Hiding external drives on the desktop."
 defaults write com.apple.finder ShowExternalHardDrivesOnDesktop -bool false
 
 # macOS: Hiding mounted servers on the desktop
-printf "%s\n"  "macOS: Hiding mounted servers on the desktop."
+printf "%s\n" "macOS: Hiding mounted servers on the desktop."
 defaults write com.apple.finder ShowMountedServersOnDesktop -bool false
 
 # macOS: Disabling File extension change warning dialog
-printf "%s\n"  "macOS: Disabling File extension change warning dialog."
+printf "%s\n" "macOS: Disabling File extension change warning dialog."
 defaults write com.apple.finder FXEnableExtensionChangeWarning -bool false
 
 # macOS: Avoid creating .DS_Store files on USB drives
-printf "%s\n"  "macOS: Avoid creating .DS_Store files on USB drives."
+printf "%s\n" "macOS: Avoid creating .DS_Store files on USB drives."
 defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true
 
 # macOS: Avoid creating .DS_Store files on Network drives
-printf "%s\n"  "macOS: Avoid creating .DS_Store files on Network drives."
+printf "%s\n" "macOS: Avoid creating .DS_Store files on Network drives."
 defaults write com.apple.desktopservices DSDontWriteNetworkStores true
 
 # macOS: Speak selected text when the key is pressed: on
@@ -249,7 +245,6 @@ defaults write com.apple.universalaccess closeViewZoomFollowsFocus -bool true
 # printf "%s\n" "macOS: Keyboard: Disable press-and-hold for keys in favor of key repeat."
 # defaults write NSGlobalDomain ApplePressAndHoldEnabled -bool false
 
-
 ###############################################################################
 # Dock                                                                        #
 ###############################################################################
@@ -267,20 +262,20 @@ printf "%s\n" "Dock: Hiding Dashboard as a Space."
 defaults write com.apple.dock "dashboard-in-overlay" -bool true
 
 # Dock: Set Icon Size
-printf "%s\n"  "Dock: Set Icon Size."
+printf "%s\n" "Dock: Set Icon Size."
 defaults write com.apple.dock tilesize -int 72
 
 # Dock: Automatically rearrange Spaces based on most recent use
-printf "%s\n"  "Dock: Automatically rearrange Spaces based on most recent use."
+printf "%s\n" "Dock: Automatically rearrange Spaces based on most recent use."
 defaults write com.apple.dock mru-spaces -bool false
 
 # Dock: Clear out the dock of default icons
-printf "%s\n"  "Dock: Clear out the dock of default icons."
+printf "%s\n" "Dock: Clear out the dock of default icons."
 defaults delete com.apple.dock persistent-apps
 defaults delete com.apple.dock persistent-others
 
 # Dock: Hiding recent applications in Dock
-printf "%s\n"  "Dock: Hiding recent applications in Dock."
+printf "%s\n" "Dock: Hiding recent applications in Dock."
 defaults write com.apple.dock show-recents -bool true
 
 # Hot corners
@@ -316,7 +311,6 @@ printf "%s\n" "Dock: Bottom right screen corner → Show application windows."
 defaults write com.apple.dock wvous-br-corner -int 3
 defaults write com.apple.dock wvous-br-modifier -int 0
 
-
 ###############################################################################
 # Finder                                                                      #
 ###############################################################################
@@ -326,32 +320,32 @@ printf "%s\n" "Finder: Show the $HOME/Library folder."
 chflags nohidden "$HOME"/Library
 
 # Finder: Hiding desktop icons
-printf "%s\n"  "Finder: Hiding desktop icons."
+printf "%s\n" "Finder: Hiding desktop icons."
 defaults write com.apple.finder CreateDesktop false
 
 # Finder: Use column view in all Finder windows by default
 # Four-letter codes for all view modes: `icnv`, `clmv`, `Flwv`, `Nlsv`
-printf "%s\n"  "Finder: Use column view in all Finder windows by default."
+printf "%s\n" "Finder: Use column view in all Finder windows by default."
 defaults write com.apple.finder FXPreferredViewStyle -string "clmv"
 
 # Finder: Showing path bar
-printf "%s\n"  "Finder: Showing path bar."
+printf "%s\n" "Finder: Showing path bar."
 defaults write com.apple.finder ShowPathbar -bool true
 
 # Finder: showing status bar
-printf "%s\n"  "Finder: showing status bar."
+printf "%s\n" "Finder: showing status bar."
 defaults write com.apple.finder ShowStatusBar -bool true
 
 # Finder: Setting sidebar icon size to small
-printf "%s\n"  "Finder: Setting sidebar icon size to small."
+printf "%s\n" "Finder: Setting sidebar icon size to small."
 defaults write NSGlobalDomain NSTableViewDefaultSizeMode -int 1
 
 # Finder: When performing a search, search the current folder by default
-printf "%s\n"  "Finder: When performing a search, search the current folder by default."
+printf "%s\n" "Finder: When performing a search, search the current folder by default."
 defaults write com.apple.finder FXDefaultSearchScope -string "SCcf"
 
 # Finder: Preventing .DS_Store files
-printf "%s\n"  "Finder: Preventing .DS_Store files."
+printf "%s\n" "Finder: Preventing .DS_Store files."
 defaults write com.apple.desktopservices DSDontWriteNetworkStores -bool true
 
 # Finder: show hidden files by default
@@ -410,76 +404,73 @@ defaults write NSGlobalDomain com.apple.springing.delay -float 0
 # “General”, “Open with”, and “Sharing & Permissions”
 printf "%s\n" "Finder: Expand the following File Info panes (General, Open with and Sharing & Permissions)."
 defaults write com.apple.finder FXInfoPanesExpanded -dict \
-	General -bool true \
-	OpenWith -bool true \
-	Privileges -bool true
-
+  General -bool true \
+  OpenWith -bool true \
+  Privileges -bool true
 
 ###############################################################################
 # Save & Print                                                                #
 ###############################################################################
 
 # Save & Print: Expanding save and print modals by default
-printf "%s\n"  "Save & Print: Expanding save and print modals by default."
+printf "%s\n" "Save & Print: Expanding save and print modals by default."
 defaults write NSGlobalDomain NSNavPanelExpandedStateForSaveMode -bool true
 defaults write NSGlobalDomain NSNavPanelExpandedStateForSaveMode2 -bool true
 defaults write NSGlobalDomain PMPrintingExpandedStateForPrint -bool true
 defaults write NSGlobalDomain PMPrintingExpandedStateForPrint2 -bool true
-
 
 ###############################################################################
 # System Preferences                                                          #
 ###############################################################################
 
 # System Preferences: Requiring password immediately after sleep or screen saver begins.
-printf "%s\n"  "System Preferences: Requiring password immediately after sleep or screen saver begins."
+printf "%s\n" "System Preferences: Requiring password immediately after sleep or screen saver begins."
 defaults write com.apple.screensaver askForPassword -int 1
 defaults write com.apple.screensaver askForPasswordDelay -int 0
 
 # System Preferences: Disabling keyboard autocorrect.
-printf "%s\n"  "System Preferences: Disabling keyboard autocorrect."
+printf "%s\n" "System Preferences: Disabling keyboard autocorrect."
 defaults write NSGlobalDomain NSAutomaticSpellingCorrectionEnabled -bool false
 
 # System Preferences: Disabling Dashboard.
-printf "%s\n"  "System Preferences: Disabling Dashboard."
+printf "%s\n" "System Preferences: Disabling Dashboard."
 defaults write com.apple.dashboard mcx-disabled -bool true
 
 # System Preferences: Hiding Dashboard as a Space.
-printf "%s\n"  "System Preferences: Hiding Dashboard as a Space."
+printf "%s\n" "System Preferences: Hiding Dashboard as a Space."
 defaults write com.apple.dock dashboard-in-overlay -bool true
 
 # System Preferences: Show battery percentage in menu bar
-printf "%s\n"  "System Preferences: Show battery percentage in menu bar."
+printf "%s\n" "System Preferences: Show battery percentage in menu bar."
 defaults write com.apple.menuextra.battery ShowPercent -string "YES"
 defaults write 'com.apple.systemuiserver' 'menuExtras' -array-add '/System/Library/CoreServices/Menu Extras/Battery.menu'
 
 # System Preferences: Enable Clock menu bar item
-printf "%s\n"  "System Preferences: Enable Clock menu bar item."
+printf "%s\n" "System Preferences: Enable Clock menu bar item."
 defaults write 'com.apple.systemuiserver' 'NSStatusItem Visible com.apple.menuextra.clock' -bool true
 defaults write 'com.apple.systemuiserver' 'menuExtras' -array-add '/System/Library/CoreServices/Menu Extras/Clock.menu'
 
 # System Preferences: Enable Network menu bar item
-printf "%s\n"  "System Preferences: Enable Network menu bar item."
+printf "%s\n" "System Preferences: Enable Network menu bar item."
 defaults write 'com.apple.systemuiserver' 'NSStatusItem Visible com.apple.menuextra.airport' -bool true
 defaults write 'com.apple.systemuiserver' 'menuExtras' -array-add '/System/Library/CoreServices/Menu Extras/AirPort.menu'
 
 # System Preferences: Enable Volume menu bar item
-printf "%s\n"  "System Preferences: Enable Volume menu bar item."
+printf "%s\n" "System Preferences: Enable Volume menu bar item."
 defaults write 'com.apple.systemuiserver' 'NSStatusItem Visible com.apple.menuextra.volume' -bool true
 defaults write 'com.apple.systemuiserver' 'menuExtras' -array-add '/System/Library/CoreServices/Menu Extras/Volume.menu'
 
 # System Preferences: Use a dark menu bar / dock
-printf "%s\n"  "System Preferences: Use a dark menu bar / dock."
+printf "%s\n" "System Preferences: Use a dark menu bar / dock."
 defaults write NSGlobalDomain AppleInterfaceStyle -string "Dark"
 
 # System Preferences: Enabling subpixel font rendering on non-Apple LCDs
-printf "%s\n"  "System Preferences: Enabling subpixel font rendering on non-Apple LCDs."
+printf "%s\n" "System Preferences: Enabling subpixel font rendering on non-Apple LCDs."
 defaults write NSGlobalDomain AppleFontSmoothing -int 1
 
 # System Preferences: Enabling HiDPI display modes (requires restart)
-printf "%s\n"  "System Preferences: Enabling HiDPI display modes (requires restart)"
+printf "%s\n" "System Preferences: Enabling HiDPI display modes (requires restart)"
 sudo defaults write /Library/Preferences/com.apple.windowserver DisplayResolutionEnabled -bool true
-
 
 ###############################################################################
 # Safari                                                                      #
@@ -491,36 +482,36 @@ defaults write com.apple.Safari UniversalSearchEnabled -bool false
 defaults write com.apple.Safari SuppressSearchSuggestions -bool true
 
 # Safari: Press Tab to highlight each item on a web page
-printf "%s\n"  "Safari: Press Tab to highlight each item on a web page."
+printf "%s\n" "Safari: Press Tab to highlight each item on a web page."
 defaults write com.apple.Safari WebKitTabToLinksPreferenceKey -bool true
 defaults write com.apple.Safari com.apple.Safari.ContentPageGroupIdentifier.WebKit2TabsToLinks -bool true
 
 # Safari: Show the full URL in the address bar (note: this still hides the scheme)
-printf "%s\n"  "Safari: Show the full URL in the address bar (note: this still hides the scheme)."
+printf "%s\n" "Safari: Show the full URL in the address bar (note: this still hides the scheme)."
 defaults write com.apple.Safari ShowFullURLInSmartSearchField -bool true
 
 # Safari: Set Safari's home page to `about:blank` for faster loading
-printf "%s\n"  "Safari: Set Safari's home page to \`about:blank\` for faster loading."
+printf "%s\n" "Safari: Set Safari's home page to \`about:blank\` for faster loading."
 defaults write com.apple.Safari HomePage -string "about:blank"
 
 # Safari: Prevent Safari from opening ‘safe' files automatically after downloading
-printf "%s\n"  "Safari: Prevent Safari from opening ‘safe' files automatically after downloading."
+printf "%s\n" "Safari: Prevent Safari from opening ‘safe' files automatically after downloading."
 defaults write com.apple.Safari AutoOpenSafeDownloads -bool false
 
 # Safari: Allow hitting the Backspace key to go to the previous page in history
-printf "%s\n"  "Safari: Allow hitting the Backspace key to go to the previous page in history."
+printf "%s\n" "Safari: Allow hitting the Backspace key to go to the previous page in history."
 # defaults write com.apple.Safari com.apple.Safari.ContentPageGroupIdentifier.WebKit2BackspaceKeyNavigationEnabled -bool true
 
 # Safari: Hide Safari's bookmarks bar by default
-printf "%s\n"  "Safari: Hiding Safari's bookmarks bar by default."
+printf "%s\n" "Safari: Hiding Safari's bookmarks bar by default."
 defaults write com.apple.Safari ShowFavoritesBar -bool false
 
 # Safari: Enabling Safari's debug menu
-printf "%s\n"  "Safari: Enabling Safari's debug menu."
+printf "%s\n" "Safari: Enabling Safari's debug menu."
 defaults write com.apple.Safari IncludeInternalDebugMenu -bool true
 
 # Safari: Disable Safari's thumbnail cache for History and Top Sites
-printf "%s\n"  "Safari: Disable Safari's thumbnail cache for History and Top Sites."
+printf "%s\n" "Safari: Disable Safari's thumbnail cache for History and Top Sites."
 defaults write com.apple.Safari DebugSnapshotsUpdatePolicy -int 2
 
 # Safari: Make Safari's search banners default to Contains instead of Starts With
@@ -579,15 +570,13 @@ defaults write com.apple.Safari DebugSnapshotsUpdatePolicy -int 2
 printf "%s\n" "Safari: Enabling Do Not Track."
 defaults write com.apple.Safari SendDoNotTrackHTTPHeader -bool true
 
-
 ###############################################################################
 # Terminal                                                                    #
 ###############################################################################
 
 # Terminal: Disabling the annoying line marks
-printf "%s\n"  "# Terminal: Disabling the annoying line marks."
+printf "%s\n" "# Terminal: Disabling the annoying line marks."
 defaults write com.apple.Terminal ShowLineMarks -int 0
-
 
 ###############################################################################
 # System                                                                      #
@@ -646,7 +635,6 @@ systemsetup -setrestartfreeze on
 # printf "%s\n" "System: Disable software updates."
 # sudo softwareupdate --schedule off
 
-
 ###############################################################################
 # Keyboard                                                                    #
 ###############################################################################
@@ -670,7 +658,6 @@ defaults write NSGlobalDomain KeyRepeat -int 0
 # Keyboard: Disable press-and-hold for keys in favor of key repeat
 printf "%s\n" "Keyboard: Disable press-and-hold for keys in favor of key repeat."
 defaults write NSGlobalDomain ApplePressAndHoldEnabled -bool false
-
 
 ###############################################################################
 # Trackpad                                                                    #
@@ -698,20 +685,9 @@ defaults write com.apple.universalaccess HIDScrollZoomModifierMask -int 262144
 printf "%s\n" "Trackpad: Follow keyboard focus while zoomed in."
 defaults write com.apple.universalaccess closeViewZoomFollowsFocus -bool true
 
-
-
-
-
-
 # Save to disk (not to iCloud) by default
 printf "%s\n" "iCloud - Save to disk by default."
 defaults write NSGlobalDomain NSDocumentSaveNewDocumentsToCloud -bool false
-
-
-
-
-
-
 
 ###############################################################################
 # Mail                                                                        #
@@ -774,7 +750,6 @@ defaults write com.apple.DiskUtility advanced-image-options -bool true
 printf "%s\n" "Game Center: Disabling Game Center."
 defaults write com.apple.gamed Disabled -bool true
 
-
 ###############################################################################
 # Mac App Store                                                               #
 ###############################################################################
@@ -812,7 +787,6 @@ defaults write com.apple.gamed Disabled -bool true
 printf "%s\n" "App Store: Enable Debug Menu in the Mac App Store."
 defaults write com.apple.appstore ShowDebugMenu -bool true
 
-
 ###############################################################################
 # Photos                                                                      #
 ###############################################################################
@@ -820,7 +794,6 @@ defaults write com.apple.appstore ShowDebugMenu -bool true
 # Prevent Photos from opening automatically when devices are plugged in
 # printf "%s\n" ""
 # defaults -currentHost write com.apple.ImageCapture disableHotPlug -bool true
-
 
 ###############################################################################
 # Messages                                                                    #
@@ -837,7 +810,6 @@ defaults write com.apple.appstore ShowDebugMenu -bool true
 # Disable continuous spell checking
 # printf "%s\n" ""
 # defaults write com.apple.messageshelper.MessageController SOInputLineSettings -dict-add "continuousSpellCheckingEnabled" -bool false
-
 
 ###############################################################################
 # Google Chrome & Google Chrome Canary                                        #
@@ -858,7 +830,6 @@ defaults write com.apple.appstore ShowDebugMenu -bool true
 # defaults write com.google.Chrome DisablePrintPreview -bool true
 # defaults write com.google.Chrome.canary DisablePrintPreview -bool true
 
-
 ###############################################################################
 # Opera & Opera Developer                                                     #
 ###############################################################################
@@ -868,14 +839,14 @@ defaults write com.apple.appstore ShowDebugMenu -bool true
 # defaults write com.operasoftware.Opera PMPrintingExpandedStateForPrint2 -boolean true
 # defaults write com.operasoftware.OperaDeveloper PMPrintingExpandedStateForPrint2 -boolean true
 
-
 ###############################################################################
 # Extras
 ###############################################################################
 
 # PowerChime: Activate audible chime when power cable is plugged in.
 printf "%s\n" "PowerChime: Activate audible chime when power cable is plugged in"
-defaults write com.apple.PowerChime ChimeOnAllHardware -bool true; open /System/Library/CoreServices/PowerChime.app
+defaults write com.apple.PowerChime ChimeOnAllHardware -bool true
+open /System/Library/CoreServices/PowerChime.app
 
 # Killal: Restart Finder and Dock (though many changes need a restart/relog)
 printf "%s\n" "Killal: Restart Finder and Dock (though many changes need a restart/relog)."

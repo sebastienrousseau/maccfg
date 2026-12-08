@@ -15,12 +15,12 @@
 
 # Install mas - Mac App Store command-line interface
 masInstall() {
-    if command -v mas >/dev/null; then
-        printf "%s\n" "Already up-to-date."
-    else
-        printf "%s\n" "Getting mas-cli - a simple command line interface for the Mac App Store."
-        brew install mas
-    fi
+  if command -v mas >/dev/null; then
+    printf "%s\n" "Already up-to-date."
+  else
+    printf "%s\n" "Getting mas-cli - a simple command line interface for the Mac App Store."
+    brew install mas
+  fi
 }
 masInstall
 
