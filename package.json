@@ -89,5 +89,5 @@
     "release:publish": "pnpm run publish --access public --ignore-scripts --@OWNER:registry='https://registry.npmjs.org'"
   },
   "type": "module",
-  "version": "0.0.4"
+  "version": "0.0.5"
 }
